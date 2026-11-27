@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run: The Great Escape</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>🦃 Turkey Run: The Great Escape</h1>
+  <p class="tagline">Thanksgiving is coming. Run, turkey, run!</p>
+</header>
+
+<main class="wrap">
+  <section class="hud" aria-label="Game status">
+    <span id="hud-level" class="pill">Level 1 · Dawn Meadow</span>
+    <span id="hud-score" class="pill">Score 0</span>
+    <span id="hud-combo" class="pill">Combo ×1</span>
+    <span id="hud-feathers" class="pill">Feathers 🪶🪶🪶</span>
+    <span id="hud-corn" class="pill">Corn 0</span>
+    <span id="hud-distance" class="pill">0 / 1200 m</span>
+    <span id="hud-speed" class="pill">26 km/h</span>
+  </section>
+
+  <div class="stage">
+    <canvas id="game" width="1280" height="720" aria-label="Turkey Run game canvas"></canvas>
+    <div id="overlay" class="overlay">
+      <h2 id="overlay-title">🦃 Turkey Run: The Great Escape</h2>
+      <p id="overlay-text"></p>
+      <p id="overlay-hint" class="hint"></p>
+      <div class="buttons">
+        <button id="start-btn" type="button">▶ Start / Next</button>
+        <button id="restart-btn" type="button">↻ Restart</button>
+        <button id="pause-btn" type="button">⏸ Pause</button>
+        <button id="mute-btn" type="button">🔊 Sound</button>
+      </div>
+    </div>
+  </div>
+
+  <p id="brief" class="brief"></p>
+
+  <section class="howto">
+    <h2>How to play</h2>
+    <ul>
+      <li><strong>Run!</strong> The turkey runs on its own — your job is the jumping.</li>
+      <li><strong>SPACE / ↑ / W</strong> (or tap the canvas) to jump; press again mid-air to <strong>flap</strong> once for extra height.</li>
+      <li>Clear fences, hay bales, traps, the farmer and foxes. <strong>Stay low under hawks</strong> — jumping into one hurts.</li>
+      <li>Grab <strong>corn</strong> (+10 × combo). Clear an obstacle while airborne for a <strong>PERFECT dodge</strong> (+25 × combo). Chaining pickups and dodges raises your <strong>combo</strong> up to ×3.</li>
+      <li>Reach the <strong>safe forest</strong> at the end of each level. You have <strong>3 feathers</strong> — lose them all and you're dinner.</li>
+      <li><strong>P</strong> pause · <strong>R</strong> restart · <strong>M</strong> mute.</li>
+    </ul>
+    <h2>Levels</h2>
+    <ol>
+      <li><strong>Dawn Meadow</strong> — 1200 m, fences, hay bales and traps.</li>
+      <li><strong>Dusk Cornfield</strong> — 1600 m, the farmer joins the chase, foxes too.</li>
+      <li><strong>Night Barnstorm</strong> — 2000 m, hawks overhead in the dark.</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Turkey Run: The Great Escape — a static canvas game. No network, no accounts, no tracking. Sounds are generated with WebAudio.</p>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
